@@ -1,0 +1,93 @@
+{
+  "language": "en",
+  "lang": "en",
+  "font": "Fredoka",
+  "mode": "order",
+  "orderMode": true,
+  "lockNext": true,
+  "bubbleSize": 150,
+  "sounds": {
+    "pop": "https://nikashum93.github.io/utki/pop.mp3",
+    "open": "https://nikashum93.github.io/utki/open.mp3",
+    "correct": "https://nikashum93.github.io/utki/correct.mp3",
+    "wrong": ""
+  },
+  "style": {
+    "bgImage": "https://img.genially.com/69280f411dd3350008276459/cf90f9b2-32f4-423e-a749-d30140675567.png",
+    "bubbleSize": 150,
+    "task": {
+      "bgColor": "rgba(124,28,4,0.85)",
+      "borderColor": "#ffd500",
+      "textColor": "#ffffff",
+      "fontSize": 22,
+      "neon": true
+    },
+    "feedback": {
+      "bgColor": "#7c1c04",
+      "borderColor": "#ffd501",
+      "textColor": "#ffffff",
+      "fontSize": 22,
+      "neon": true,
+      "imageSize": 600
+    }
+  },
+  "finalFeedback": "Thank you!",
+  "feedbackImage": "https://img.genially.com/69280f411dd3350008276459/df74b690-68fc-48a5-ba3a-379fc8343867.png",
+  "feedbackEnabled": true,
+  "feedbackMode": "both",
+  "autoDistractors": false,
+  "quizUseOtherCorrect": false,
+  "quizMaxOptions": 4,
+  "tasks": [
+    {
+      "question": "Will your family decorate the house tomorrow?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will you learn to ski this winter?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will your best friend visit you during the holidays?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will you eat traditional Christmas food?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will your parents give you pocket money?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will you watch a Christmas cartoon tonight?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will your family play board games on New Year's Eve?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will you make a New Year's resolution?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will your school organise a Christmas party?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Will you have a lot of fun next year?",
+      "correct": [],
+      "wrong": []
+    }
+  ]
+}
