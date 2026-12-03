@@ -1,0 +1,86 @@
+{
+  "language": "en",
+  "font": "Roboto",
+  "fontSize": 24,
+  "textColor": "#004d65",
+  "speed": 5,
+  "style": {
+    "shape": "rounded",
+    "pad": 22,
+    "bgColor": "#1a1a1a",
+    "bgImages": [
+      "https://img.genially.com/6182dc9a4de9160018a8a4cf/33e5498e-352e-41f5-b494-e8ea2fb886c3.png"
+    ],
+    "bgImage": "",
+    "borderOn": true,
+    "borderColor": "#ffffff",
+    "borderWidth": 1,
+    "shadow": true,
+    "glow": false,
+    "glowColor": "#00f0ff",
+    "fx3d": false,
+    "opacity": 1,
+    "imgBox": 160
+  },
+  "randomLevels": false,
+  "start": {
+    "title": "WINTER TIME",
+    "btnText": ""
+  },
+  "direction": "down",
+  "finalFeedback": "",
+  "levels": [
+    {
+      "target": "LETTERS",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "S",
+        "T",
+        "M",
+        "P"
+      ],
+      "wrong": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "timer": 30
+    },
+    {
+      "target": "NUMBERS",
+      "correct": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "wrong": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "M",
+        "O",
+        "P",
+        "T"
+      ],
+      "timer": 30
+    }
+  ]
+}
