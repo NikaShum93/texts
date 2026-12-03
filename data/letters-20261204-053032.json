@@ -1,0 +1,86 @@
+{
+  "language": "en",
+  "font": "Roboto",
+  "fontSize": 24,
+  "textColor": "#004d65",
+  "speed": 2,
+  "style": {
+    "shape": "rounded",
+    "pad": 22,
+    "bgColor": "#1a1a1a",
+    "bgImages": [
+      "https://img.genially.com/6182dc9a4de9160018a8a4cf/33e5498e-352e-41f5-b494-e8ea2fb886c3.png"
+    ],
+    "bgImage": "",
+    "borderOn": true,
+    "borderColor": "#ffffff",
+    "borderWidth": 1,
+    "shadow": true,
+    "glow": false,
+    "glowColor": "#00f0ff",
+    "fx3d": false,
+    "opacity": 1,
+    "imgBox": 160
+  },
+  "randomLevels": false,
+  "start": {
+    "title": "WINTER TIME",
+    "btnText": ""
+  },
+  "direction": "down",
+  "finalFeedback": "",
+  "levels": [
+    {
+      "target": "LETTERS",
+      "correct": [
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/f7f42f9e-c7e3-42fc-95ed-8af06dbef564.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/6f7ce1d3-9eac-4cb3-a01f-42a379840d76.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/643523b2-bc47-492e-ab4d-701bc28d73e0.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/b97af731-8dcb-4e22-9ddb-632c5dd748be.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/e0a4ce2a-cd9d-40c4-929b-7bc3f5550cb7.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/30f142b8-6c2d-4970-b8d3-ed3ee1ad6afb.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/53665400-8028-4036-9d00-1eafa0b44764.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/80c0e232-3596-4dcd-b0ec-bc2379052a77.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/1770b45e-fd96-447f-a5d4-cfc0a51b222e.png"
+      ],
+      "wrong": [
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/3b1b03b4-aca8-4723-8dec-90503bd092c3.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/202cf797-6a4c-41d8-8047-21dddd3a6a90.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/64c92cd7-9497-49c2-afda-4007df88648f.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/3394888f-08fc-43d3-b2b1-d1b582c4959f.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/436308d8-4604-45c3-94ae-fd11fac92593.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/14134883-94f9-4cf5-96fb-a5d166fc0b39.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/90fb54be-605a-4f0e-8fa1-e916bd27061d.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/02b33e80-dbaf-4334-a568-5d7c8a9a6b9b.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/4d679638-2250-46c5-84ce-a71d5c1abad6.png"
+      ],
+      "timer": 30
+    },
+    {
+      "target": "NUMBERS",
+      "correct": [
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/3b1b03b4-aca8-4723-8dec-90503bd092c3.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/202cf797-6a4c-41d8-8047-21dddd3a6a90.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/64c92cd7-9497-49c2-afda-4007df88648f.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/3394888f-08fc-43d3-b2b1-d1b582c4959f.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/436308d8-4604-45c3-94ae-fd11fac92593.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/14134883-94f9-4cf5-96fb-a5d166fc0b39.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/90fb54be-605a-4f0e-8fa1-e916bd27061d.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/02b33e80-dbaf-4334-a568-5d7c8a9a6b9b.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/4d679638-2250-46c5-84ce-a71d5c1abad6.png"
+      ],
+      "wrong": [
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/f7f42f9e-c7e3-42fc-95ed-8af06dbef564.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/6f7ce1d3-9eac-4cb3-a01f-42a379840d76.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/643523b2-bc47-492e-ab4d-701bc28d73e0.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/b97af731-8dcb-4e22-9ddb-632c5dd748be.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/e0a4ce2a-cd9d-40c4-929b-7bc3f5550cb7.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/30f142b8-6c2d-4970-b8d3-ed3ee1ad6afb.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/53665400-8028-4036-9d00-1eafa0b44764.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/80c0e232-3596-4dcd-b0ec-bc2379052a77.png",
+        "https://img.genially.com/6182dc9a4de9160018a8a4cf/1770b45e-fd96-447f-a5d4-cfc0a51b222e.png"
+      ],
+      "timer": 30
+    }
+  ]
+}
