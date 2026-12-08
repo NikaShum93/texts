@@ -1,0 +1,187 @@
+{
+  "language": "en",
+  "lang": "en",
+  "font": "Inter",
+  "mode": "quiz",
+  "orderMode": false,
+  "lockNext": true,
+  "bubbleSize": 126,
+  "sounds": {
+    "pop": "https://nikashum93.github.io/utki/pop.mp3",
+    "open": "https://nikashum93.github.io/utki/open.mp3",
+    "correct": "https://nikashum93.github.io/utki/correct.mp3",
+    "wrong": ""
+  },
+  "style": {
+    "bgImage": "https://img.genially.com/69280f411dd3350008276459/c110d000-6921-4eab-8bad-84f9bb450fbd.png",
+    "bubbleSize": 126,
+    "task": {
+      "bgColor": "rgba(255,189,85,0.8)",
+      "borderColor": "#fc8400",
+      "textColor": "#ffffff",
+      "fontSize": 22,
+      "neon": true
+    },
+    "feedback": {
+      "bgColor": "#ffbd55",
+      "borderColor": "#fc8400",
+      "textColor": "#ffffff",
+      "fontSize": 22,
+      "neon": true,
+      "imageSize": 300
+    }
+  },
+  "finalFeedback": "🎉 Well Done!",
+  "feedbackImage": "https://img.genially.com/69280f411dd3350008276459/fdffbf9c-ed04-4033-a81e-503531b9fde8.png",
+  "feedbackEnabled": true,
+  "feedbackMode": "both",
+  "autoDistractors": false,
+  "quizUseOtherCorrect": false,
+  "quizMaxOptions": 2,
+  "tasks": [
+    {
+      "question": "__________ you a student?",
+      "correct": [
+        "Are"
+      ],
+      "wrong": [
+        "Do"
+      ]
+    },
+    {
+      "question": "__________ they like bananas?",
+      "correct": [
+        "Do"
+      ],
+      "wrong": [
+        "Are"
+      ]
+    },
+    {
+      "question": "__________ you play basketball?",
+      "correct": [
+        "Do"
+      ],
+      "wrong": [
+        "Are"
+      ]
+    },
+    {
+      "question": "__________ they happy?",
+      "correct": [
+        "Are"
+      ],
+      "wrong": [
+        "Do"
+      ]
+    },
+    {
+      "question": "__________ we friends?",
+      "correct": [
+        "Are"
+      ],
+      "wrong": [
+        "Do"
+      ]
+    },
+    {
+      "question": "__________ you read books?",
+      "correct": [
+        "Do"
+      ],
+      "wrong": [
+        "Are"
+      ]
+    },
+    {
+      "question": "__________ the boys play football?",
+      "correct": [
+        "Do"
+      ],
+      "wrong": [
+        "Are"
+      ]
+    },
+    {
+      "question": "__________ your parents at home?",
+      "correct": [
+        "Are"
+      ],
+      "wrong": [
+        "Do"
+      ]
+    },
+    {
+      "question": "__________ the dogs black?",
+      "correct": [
+        "Are"
+      ],
+      "wrong": [
+        "Do"
+      ]
+    },
+    {
+      "question": "__________ you like chocolate?",
+      "correct": [
+        "Do"
+      ],
+      "wrong": [
+        "Are"
+      ]
+    },
+    {
+      "question": "__________ they swim in the pool?",
+      "correct": [
+        "Do"
+      ],
+      "wrong": [
+        "Are"
+      ]
+    },
+    {
+      "question": "__________ your friends funny?",
+      "correct": [
+        "Are"
+      ],
+      "wrong": [
+        "Do"
+      ]
+    },
+    {
+      "question": "__________ the cats drink milk?",
+      "correct": [
+        "Do"
+      ],
+      "wrong": [
+        "Are"
+      ]
+    },
+    {
+      "question": "__________ you eight?",
+      "correct": [
+        "Are"
+      ],
+      "wrong": [
+        "Do"
+      ]
+    },
+    {
+      "question": "__________ the girls dance?",
+      "correct": [
+        "Do"
+      ],
+      "wrong": [
+        "Are"
+      ]
+    },
+    {
+      "question": "__________ we in the park?",
+      "correct": [
+        "Are"
+      ],
+      "wrong": [
+        "Do"
+      ]
+    }
+  ]
+}
