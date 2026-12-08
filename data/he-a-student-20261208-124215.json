@@ -1,0 +1,187 @@
+{
+  "language": "en",
+  "lang": "en",
+  "font": "Inter",
+  "mode": "quiz",
+  "orderMode": false,
+  "lockNext": true,
+  "bubbleSize": 126,
+  "sounds": {
+    "pop": "https://nikashum93.github.io/utki/pop.mp3",
+    "open": "https://nikashum93.github.io/utki/open.mp3",
+    "correct": "https://nikashum93.github.io/utki/correct.mp3",
+    "wrong": ""
+  },
+  "style": {
+    "bgImage": "https://img.genially.com/69280f411dd3350008276459/82a88df5-59d5-438d-b5e9-368b79a45137.png",
+    "bubbleSize": 126,
+    "task": {
+      "bgColor": "rgba(255,189,85,0.8)",
+      "borderColor": "#fc8400",
+      "textColor": "#ffffff",
+      "fontSize": 22,
+      "neon": true
+    },
+    "feedback": {
+      "bgColor": "#ffbd55",
+      "borderColor": "#fc8400",
+      "textColor": "#ffffff",
+      "fontSize": 22,
+      "neon": true,
+      "imageSize": 300
+    }
+  },
+  "finalFeedback": "🎉 Well Done!",
+  "feedbackImage": "https://img.genially.com/69280f411dd3350008276459/fdffbf9c-ed04-4033-a81e-503531b9fde8.png",
+  "feedbackEnabled": true,
+  "feedbackMode": "both",
+  "autoDistractors": false,
+  "quizUseOtherCorrect": false,
+  "quizMaxOptions": 2,
+  "tasks": [
+    {
+      "question": "__________ he a student?",
+      "correct": [
+        "Is"
+      ],
+      "wrong": [
+        "Does"
+      ]
+    },
+    {
+      "question": "__________ she like apples?",
+      "correct": [
+        "Does"
+      ],
+      "wrong": [
+        "Is"
+      ]
+    },
+    {
+      "question": "__________ he play football?",
+      "correct": [
+        "Does"
+      ],
+      "wrong": [
+        "Is"
+      ]
+    },
+    {
+      "question": "__________ she happy?",
+      "correct": [
+        "Is"
+      ],
+      "wrong": [
+        "Does"
+      ]
+    },
+    {
+      "question": "__________ it a cat?",
+      "correct": [
+        "Is"
+      ],
+      "wrong": [
+        "Does"
+      ]
+    },
+    {
+      "question": "__________ Tom go to school?",
+      "correct": [
+        "Does"
+      ],
+      "wrong": [
+        "Is"
+      ]
+    },
+    {
+      "question": "__________ Ann read books?",
+      "correct": [
+        "Does"
+      ],
+      "wrong": [
+        "Is"
+      ]
+    },
+    {
+      "question": "__________ your mum a teacher?",
+      "correct": [
+        "Is"
+      ],
+      "wrong": [
+        "Does"
+      ]
+    },
+    {
+      "question": "__________ the dog big?",
+      "correct": [
+        "Is"
+      ],
+      "wrong": [
+        "Does"
+      ]
+    },
+    {
+      "question": "__________ he eat bananas?",
+      "correct": [
+        "Does"
+      ],
+      "wrong": [
+        "Is"
+      ]
+    },
+    {
+      "question": "__________ she sing songs?",
+      "correct": [
+        "Does"
+      ],
+      "wrong": [
+        "Is"
+      ]
+    },
+    {
+      "question": "__________ your dad tall?",
+      "correct": [
+        "Is"
+      ],
+      "wrong": [
+        "Does"
+      ]
+    },
+    {
+      "question": "__________ the cat sleep on the sofa?",
+      "correct": [
+        "Does"
+      ],
+      "wrong": [
+        "Is"
+      ]
+    },
+    {
+      "question": "__________ Ben seven?",
+      "correct": [
+        "Is"
+      ],
+      "wrong": [
+        "Does"
+      ]
+    },
+    {
+      "question": "__________ Lucy like ice cream?",
+      "correct": [
+        "Does"
+      ],
+      "wrong": [
+        "Is"
+      ]
+    },
+    {
+      "question": "__________ it cold today?",
+      "correct": [
+        "Is"
+      ],
+      "wrong": [
+        "Does"
+      ]
+    }
+  ]
+}
