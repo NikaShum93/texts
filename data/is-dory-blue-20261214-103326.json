@@ -1,0 +1,83 @@
+{
+  "language": "en",
+  "lang": "en",
+  "font": "Inter",
+  "mode": "order",
+  "orderMode": true,
+  "lockNext": true,
+  "bubbleSize": 142,
+  "sounds": {
+    "pop": "https://nikashum93.github.io/utki/pop.mp3",
+    "open": "https://nikashum93.github.io/utki/open.mp3",
+    "correct": "https://nikashum93.github.io/utki/correct.mp3",
+    "wrong": ""
+  },
+  "style": {
+    "bgImage": "https://static.klipy.com/ii/a5166a66b33e26d783bf95ac62ea3cdb/79/b2/sbWYDNKA.gif",
+    "bubbleSize": 142,
+    "task": {
+      "bgColor": "rgba(56,56,255,0.85)",
+      "borderColor": "#24e7e3",
+      "textColor": "#ffffff",
+      "fontSize": 22,
+      "neon": true
+    },
+    "feedback": {
+      "bgColor": "#3838ff",
+      "borderColor": "#23e7e3",
+      "textColor": "#ffffff",
+      "fontSize": 22,
+      "neon": true,
+      "imageSize": 300
+    }
+  },
+  "finalFeedback": "🎉 Well Done!",
+  "feedbackImage": "https://i.postimg.cc/prHF0XG1/AI-(4).gif",
+  "feedbackEnabled": true,
+  "feedbackMode": "text",
+  "autoDistractors": false,
+  "quizUseOtherCorrect": false,
+  "quizMaxOptions": 4,
+  "tasks": [
+    {
+      "question": "Is Dory blue?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Can you swim?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Do you like fish?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Has Dory got a tail?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Are sharks big?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Can dolphins jump?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Do fish live in the ocean?",
+      "correct": [],
+      "wrong": []
+    },
+    {
+      "question": "Has a turtle got a shell?",
+      "correct": [],
+      "wrong": []
+    }
+  ]
+}
