@@ -1,0 +1,56 @@
+{
+  "language": "ru",
+  "font": "PT Sans",
+  "fontSize": 24,
+  "textColor": "#0d00c7",
+  "speed": 3,
+  "style": {
+    "shape": "rounded",
+    "pad": 22,
+    "bgColor": "#1a1a1a",
+    "bgImages": [
+      "https://img.genially.com/team-65a66a3448e2b6001400e1d7/6b2e1872bbb13e90f3b558d2/__.png"
+    ],
+    "bgImage": "",
+    "borderOn": false,
+    "borderColor": "#ffffff",
+    "borderWidth": 1,
+    "shadow": false,
+    "glow": false,
+    "glowColor": "#00f0ff",
+    "fx3d": false,
+    "opacity": 1,
+    "imgBox": 160
+  },
+  "randomLevels": false,
+  "start": {
+    "title": "Снегопад",
+    "btnText": "начать"
+  },
+  "direction": "down",
+  "finalFeedback": "Отличная работа!",
+  "levels": [
+    {
+      "target": "слоги с буквой Ш",
+      "correct": [
+        "ША",
+        "ШО",
+        "ШУ",
+        "АШ",
+        "ОШ",
+        "УШ"
+      ],
+      "wrong": [
+        "МА",
+        "АМ",
+        "ХО",
+        "УХ",
+        "СУ",
+        "УС",
+        "АР",
+        "РО"
+      ],
+      "timer": 80
+    }
+  ]
+}
